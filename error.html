@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Error | Diva Portfolio</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #020617, #0f172a);
+      color: #e5e7eb;
+      text-align: center;
+    }
+
+    .error-container {
+      animation: fadeIn 1.2s ease-in-out;
+    }
+
+    h1 {
+      font-size: 6rem;
+      color: #38bdf8;
+    }
+
+    h2 {
+      margin-top: 10px;
+      font-size: 1.8rem;
+    }
+
+    p {
+      margin: 15px 0 30px;
+      opacity: 0.85;
+    }
+
+    a {
+      display: inline-block;
+      padding: 12px 30px;
+      background: #38bdf8;
+      color: #020617;
+      text-decoration: none;
+      border-radius: 30px;
+      font-weight: 600;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    a:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 25px rgba(56, 189, 248, 0.4);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.9); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    @media (max-width: 600px) {
+      h1 { font-size: 4rem; }
+      h2 { font-size: 1.4rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="error-container">
+    <h1>404</h1>
+    <h2>Page Not Found</h2>
+    <p>Sorry, the page you are looking for does not exist or has been moved.</p>
+    <a href="index.html">Go Back Home</a>
+  </div>
+
+</body>
+</html>
+

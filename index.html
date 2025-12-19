@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diva | Professional Portfolio</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #0f172a;
+      color: #e5e7eb;
+      line-height: 1.6;
+    }
+
+    header {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background: linear-gradient(135deg, #0f172a, #020617);
+      animation: fadeIn 1.5s ease-in-out;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      color: #38bdf8;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      margin-top: 10px;
+      opacity: 0.9;
+    }
+
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      background: rgba(2, 6, 23, 0.8);
+      backdrop-filter: blur(10px);
+      z-index: 100;
+    }
+
+    nav a {
+      color: #e5e7eb;
+      margin-left: 20px;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    section {
+      padding: 80px 10%;
+      animation: slideUp 1.2s ease forwards;
+    }
+
+    section h2 {
+      font-size: 2.2rem;
+      margin-bottom: 30px;
+      color: #38bdf8;
+    }
+
+    .card-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: #020617;
+      padding: 25px;
+      border-radius: 15px;
+      transition: transform 0.4s, box-shadow 0.4s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 20px 40px rgba(56, 189, 248, 0.25);
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      color: #e5e7eb;
+    }
+
+    .review {
+      font-style: italic;
+      opacity: 0.9;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      background: #020617;
+      margin-top: 50px;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes slideUp {
+      from { transform: translateY(40px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    @media (max-width: 768px) {
+      header h1 { font-size: 2.2rem; }
+      section { padding: 60px 6%; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <strong>Diva</strong>
+    <div>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#reviews">Reviews</a>
+    </div>
+  </nav>
+
+  <header>
+    <h1>Hi, I'm Diva 👋</h1>
+    <p>Software Engineer | Cloud & Full Stack Developer</p>
+  </header>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="card-container">
+      <div class="card">
+        <h3>BMI Web Application</h3>
+        <p>Full-stack web app using HTML, CSS, JS, MongoDB deployed on AWS EC2.</p>
+      </div>
+      <div class="card">
+        <h3>Flask CI/CD Pipeline</h3>
+        <p>Automated Flask application deployment using Jenkins CI/CD.</p>
+      </div>
+      <div class="card">
+        <h3>Tourist Assistance Website</h3>
+        <p>Provides essential travel information and guidance for tourists.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="card-container">
+      <div class="card">
+        <h3>Associate System Engineer (Fresher)</h3>
+        <p>Hands-on experience with AWS EC2, S3, Linux, CI/CD, and full-stack development.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="certifications">
+    <h2>Certifications</h2>
+    <div class="card-container">
+      <div class="card">
+        <h3>AWS Cloud Fundamentals</h3>
+        <p>EC2, S3, IAM, Auto Scaling, Load Balancer concepts.</p>
+      </div>
+      <div class="card">
+        <h3>Python & Data Analytics</h3>
+        <p>Data analysis, scripting, and backend development.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <h2>Reviews</h2>
+    <div class="card-container">
+      <div class="card review">
+        “Diva shows strong problem-solving skills and cloud knowledge.”
+      </div>
+      <div class="card review">
+        “Quick learner with hands-on AWS and deployment experience.”
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Diva | Professional Portfolio</p>
+  </footer>
+
+</body>
+</html>
